@@ -50,18 +50,15 @@
     saveMe();
     code = c; kicked = false; retries = 0;
     $('#joinBtn').disabled = true;
-    err('Connecting… 🛷');
+    err('Connecting to the TV… 🛷');
     connect();
   }
   function err(t) { $('#jErr').textContent = t; }
 
   function connect() {
     if (net) net.destroy();
-    net = Net.join(code, {
-      onOpen() {
-        retries = 0;
-        net.send({ t: 'hello', id: me.id, name: me.name, avatar: me.avatar, team: me.team });
-      },
+    net = Net.join(code, { t: 'hello', id: me.id, name: me.name, avatar: me.avatar, team: me.team }, {
+      onOpen() { retries = 0; },
       onData: onMsg,
       onClose: lost,
       onError(msg) {
@@ -87,6 +84,7 @@
     if (!m || typeof m !== 'object') return;
     if (m.t === 'welcome') {
       if (m.name) { me.name = m.name; saveMe(); }
+      err(''); $('#joinBtn').disabled = false;
       FX.$('.screen.active').classList.remove('active');
       $('#screen-play').classList.add('active');
       history.replaceState(null, '', location.pathname + '?room=' + code);
