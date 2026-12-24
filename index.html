@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Jingle Brains</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <!-- HOME -->
+  <main id="screen-home" class="screen active">
+    <div class="hero">
+      <div class="logo">🧠🎄</div>
+      <h1>Jingle <span>Brains</span></h1>
+      <p class="tag">The Christmas game show for the whole family</p>
+    </div>
+    <div class="panel narrow">
+      <button id="hostBtn" class="btn big red">📺 Host on this screen</button>
+      <p class="hint">Use the TV or laptop everyone can see.</p>
+      <button id="goJoinBtn" class="btn big green">📱 Join on my phone</button>
+      <p class="hint">Everyone else joins with the room code.</p>
+    </div>
+    <div class="panel narrow how">
+      <h2>How to play</h2>
+      <ol>
+        <li>One screen <b>hosts</b> and shows a room code and QR code.</li>
+        <li>Everyone joins on a phone and picks <b>Team Elf 🧝</b> or <b>Team Reindeer 🦌</b>. Mix the kids and grown-ups!</li>
+        <li>Three rounds: <b>Christmas Trivia</b>, <b>Emoji Guess</b> and the <b>Family Round</b>.</li>
+        <li>Faster right answers score more points. Your team's score is its <i>average</i>, so team size doesn't matter.</li>
+      </ol>
+    </div>
+  </main>
+
+  <!-- PHONE: JOIN FORM -->
+  <main id="screen-join" class="screen">
+    <div class="panel narrow">
+      <h2 class="center">Join the game</h2>
+      <label>Room code <input id="jCode" maxlength="6" placeholder="ABCD" autocomplete="off" autocapitalize="characters"></label>
+      <label>Your name <input id="jName" maxlength="14" placeholder="e.g. Grandma" autocomplete="off"></label>
+      <div class="lbl">Pick your face</div>
+      <div id="avatars" class="avatars"></div>
+      <div class="lbl">Pick your team</div>
+      <div class="team-pick">
+        <button class="tbtn elf" data-team="elf">🧝<br>Team Elf</button>
+        <button class="tbtn deer" data-team="deer">🦌<br>Team Reindeer</button>
+      </div>
+      <button id="joinBtn" class="btn big green">Join! 🎁</button>
+      <p id="jErr" class="err"></p>
+      <button id="joinBack" class="btn ghost small">← Back</button>
+    </div>
+  </main>
+
+  <!-- PHONE: PLAYING -->
+  <main id="screen-play" class="screen">
+    <header id="pbar" class="pbar"></header>
+    <div id="pstage" class="pstage"></div>
+  </main>
+
+  <!-- HOST -->
+  <main id="screen-host" class="screen">
+    <div id="hbar" class="hbar">
+      <div id="hTeams" class="hteams"></div>
+      <div class="htools">
+        <button id="musicBtn" class="icon-btn" title="Music on/off">🎵</button>
+        <button id="fsBtn" class="icon-btn" title="Full screen">⛶</button>
+      </div>
+    </div>
+    <div id="hstage" class="hstage"></div>
+  </main>
+
+  <!-- HOST: QUESTION EDITOR -->
+  <div id="editor" class="overlay" hidden>
+    <div class="panel wide">
+      <h2>✏️ Your family questions</h2>
+      <p class="muted">These come first in the Family Round. Leave the wrong answers blank to use players' names instead, which is good for questions like "Who burnt the turkey in 2019?". They're saved in this browser.</p>
+      <div class="ed-form">
+        <input id="eQ" maxlength="140" placeholder="Question, e.g. Who snores the loudest?">
+        <input id="eA" maxlength="40" placeholder="Right answer, e.g. Uncle Dave">
+        <input id="eW1" maxlength="40" placeholder="Wrong answer (optional)">
+        <input id="eW2" maxlength="40" placeholder="Wrong answer (optional)">
+        <input id="eW3" maxlength="40" placeholder="Wrong answer (optional)">
+        <button id="eAdd" class="btn green">+ Add question</button>
+      </div>
+      <ul id="eList" class="ed-list"></ul>
+      <button id="eClose" class="btn big">Done</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/host.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
