@@ -163,6 +163,39 @@
     { e: '🐭🤫🏠🌙🎅', a: ['\'Twas the Night Before Christmas', 'Silent Night', 'Home Alone', 'The Polar Express'] },
     { e: '👀💋🎅👩', a: ['I Saw Mommy Kissing Santa Claus', 'Santa Baby', 'Last Christmas', 'Here Comes Santa Claus'] },
     { e: '🎅🐶🐱🎁', a: ['Here Comes Santa Claus', 'Jingle Bells', 'Santa Baby', 'Feliz Navidad'] },
+
+    // ---- more movies ----
+    { e: '🎅👦🚀🎁', a: ['Arthur Christmas', 'The Polar Express', 'Elf', 'Lost in Space'] },
+    { e: '✉️📮🎅🧸', a: ['Klaus', 'Elf', 'Miracle on 34th Street', 'The Santa Clause'] },
+    { e: '🏠💡💡💡⚡👨', a: ['Christmas Vacation', 'Home Alone', 'The Grinch', 'Jingle All the Way'] },
+    { e: '🐸🐷👻💰', a: ['The Muppet Christmas Carol', 'Shrek the Halls', 'A Christmas Carol', 'The Nightmare Before Christmas'] },
+    { e: '👨🏃‍♂️🛍️🧸', a: ['Jingle All the Way', 'Home Alone', 'Elf', 'Christmas Vacation'] },
+    { e: '🎅👊👨', a: ['Fred Claus', 'The Santa Clause', 'Bad Santa', 'Klaus'] },
+    { e: '⛄👦✈️🌙', a: ['The Snowman', 'Frosty the Snowman', 'Frozen', 'The Polar Express'] },
+    { e: '🎅⚖️👧🏬', a: ['Miracle on 34th Street', 'The Santa Clause', 'Elf', 'Home Alone'] },
+    { e: '👼🔔🌉👨', a: ['It\'s a Wonderful Life', 'The Polar Express', 'Miracle on 34th Street', 'Silent Night'] },
+    { e: '👦👓🦵💡', a: ['A Christmas Story', 'Home Alone', 'Christmas Vacation', 'Elf'] },
+
+    // ---- more songs ----
+    { e: '🥈🔔🔔', a: ['Silver Bells', 'Jingle Bells', 'Carol of the Bells', 'Jingle Bell Rock'] },
+    { e: '🎅👶💎', a: ['Santa Baby', 'Here Comes Santa Claus', 'Santa Claus Is Comin\' to Town', 'Last Christmas'] },
+    { e: '⬆️🏠🦌🦌', a: ['Up on the Housetop', 'I\'ll Be Home for Christmas', 'Rudolph the Red-Nosed Reindeer', 'Here Comes Santa Claus'] },
+    { e: '👂❓👂', a: ['Do You Hear What I Hear?', 'Silent Night', 'Jingle Bells', 'Let It Snow'] },
+    { e: '😮😇🌙', a: ['O Holy Night', 'Silent Night', 'O Christmas Tree', 'Joy to the World'] },
+    { e: '👩🎶🔔🔔', a: ['Carol of the Bells', 'Silver Bells', 'Jingle Bells', 'Jingle Bell Rock'] },
+    { e: '👶🥶🚪', a: ['Baby It\'s Cold Outside', 'Let It Snow', 'Santa Baby', 'Frosty the Snowman'] },
+    { e: '⏰🏆✨📅', a: ['It\'s the Most Wonderful Time of the Year', 'Joy to the World', 'Rockin\' Around the Christmas Tree', 'Winter Wonderland'] },
+    { e: '🏃🦌🏃', a: ['Run Rudolph Run', 'Rudolph the Red-Nosed Reindeer', 'Sleigh Ride', 'Grandma Got Run Over by a Reindeer'] },
+    { e: '🌿😄🎄', a: ['A Holly Jolly Christmas', 'Deck the Halls', 'O Christmas Tree', 'White Christmas'] },
+    { e: '💙🎄', a: ['Blue Christmas', 'White Christmas', 'O Christmas Tree', 'Last Christmas'] },
+    { e: '🌠🙏😊🎄', a: ['We Wish You a Merry Christmas', 'Joy to the World', 'O Christmas Tree', 'Silent Night'] },
+    { e: '🐄🌾👶⭐', a: ['Away in a Manger', 'Silent Night', 'The Little Drummer Boy', 'We Three Kings'] },
+    { e: '❄️🌍😲', a: ['Winter Wonderland', 'Let It Snow', 'Joy to the World', 'White Christmas'] },
+    { e: '🎄📝❤️👉', a: ['All I Want for Christmas Is You', 'Last Christmas', 'Santa Baby', 'I\'ll Be Home for Christmas'] },
+    { e: '⏮️🎄💔', a: ['Last Christmas', 'Blue Christmas', 'All I Want for Christmas Is You', 'White Christmas'] },
+    { e: '1️⃣2️⃣📅🎁', a: ['The Twelve Days of Christmas', 'Deck the Halls', 'We Three Kings', 'Here Comes Santa Claus'] },
+    { e: '👼📯🎶', a: ['Hark! The Herald Angels Sing', 'Joy to the World', 'O Holy Night', 'The Little Drummer Boy'] },
+    { e: '👑👍❄️', a: ['Good King Wenceslas', 'We Three Kings', 'Let It Snow', 'Frosty the Snowman'] },
   ];
 
   // "Most likely to…": the answers are the players' names; whatever the family picks most is right.
